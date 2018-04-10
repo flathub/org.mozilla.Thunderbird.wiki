@@ -1,6 +1,6 @@
 ## Install dependencies
 
-Thunderbird is built against the [GNOME flatpak runtime and SDK](https://github.com/flathub/org.mozilla.Thunderbird/blob/master/org.mozilla.Thunderbird.json#L3-L5),
+Thunderbird is built against the [GNOME runtime and SDK](https://github.com/flathub/org.mozilla.Thunderbird/blob/master/org.mozilla.Thunderbird.json#L3-L5),
 to install them, one should follow these steps:
 
 ```shell
