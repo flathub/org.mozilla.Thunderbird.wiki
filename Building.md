@@ -20,3 +20,12 @@ First thing you'll wan to do if you haven't already, is clone the repo:
 `git clone https://github.com/flathub/org.mozilla.Thunderbird.git`
 
 Then `cd org.mozilla.Thunderbird` and `make`.
+
+### Cross compiling
+
+If you're on `x86_64` and want to
+compile for `i386`, this can be done via:
+
+`make BUILD_OPTIONS="--arch=i386"`
+
+Keep in mind though, you'll need to install the `i386` platform and SDK.
