@@ -9,7 +9,7 @@ $ flatpak --user install flathub org.gnome.Platform/x86_64/3.28
 $ flatpak --user install flathub org.gnome.Sdk/x86_64/3.28
 ```
 You should replace `x86_64` with your architecture (`i386`, `arm`, `aarch64`, `x86_64`)
-and `3.28` with the current version of the runtime(s) used in the [`org.mozilla.Thunderbird.json` file](https://github.com/flathub/org.mozilla.Thunderbird/blob/master/org.mozilla.Thunderbird.json#L3-L5).
+and `3.28` with the current version of the runtimes and SDK used in the [`org.mozilla.Thunderbird.json` file](https://github.com/flathub/org.mozilla.Thunderbird/blob/master/org.mozilla.Thunderbird.json#L3-L5).
 
 ## Flatpak builder
 
