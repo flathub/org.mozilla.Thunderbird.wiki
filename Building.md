@@ -5,11 +5,21 @@ to install them, one should follow these steps:
 
 ```shell
 $ flatpak --user remote-add --if-not-exists flathub https://flathub.org/repo/flathub.flatpakrepo
-$ flatpak --user install org.gnome.Platform/x86_64/3.28
-$ flatpak --user install org.gnome.Sdk/x86_64/3.28
+$ flatpak --user install flathub org.gnome.Platform/x86_64/3.28
+$ flatpak --user install flathub org.gnome.Sdk/x86_64/3.28
 ```
 You should replace `x86_64` with your architecture (`i386`, `arm`, `aarch64`, `x86_64`)
 and `3.28` with the current version of the runtime(s) used in the [`org.mozilla.Thunderbird.json` file](https://github.com/flathub/org.mozilla.Thunderbird/blob/master/org.mozilla.Thunderbird.json#L3-L5).
+
+## Flatpak builder
+
+`flatpak-builder` can be installed as a flatpak, this provides the benefit of
+having a possibly more up-to-date version of `flatpak-builder`. To install,
+follow these steps:
+
+```shell
+$ flatpak --user install flathub org.flatpak.Builder
+```
 
 To make compilation smoother, we use `make`, which can be installed from your package manager.
 
@@ -19,7 +29,7 @@ First thing you'll wan to do if you haven't already, is clone the repo:
 
 `git clone https://github.com/flathub/org.mozilla.Thunderbird.git`
 
-Then `cd org.mozilla.Thunderbird` and `make`.
+Then `cd org.mozilla.Thunderbird` and `make` or `make FLATPAK_BUILDER="flatpak run org.flatpak.Builder"`.
 
 ### Cross compiling
 
