@@ -1,15 +1,13 @@
 ## Install dependencies
 
-Thunderbird is built against the [GNOME runtime and SDK](https://github.com/flathub/org.mozilla.Thunderbird/blob/master/org.mozilla.Thunderbird.json#L3-L5),
-to install them, one should follow these steps:
+Thunderbird is built against the [Freedesktop SDK](https://gitlab.com/freedesktop-sdk/freedesktop-sdk),
+to install it, one should follow these steps:
 
 ```shell
 $ flatpak --user remote-add --if-not-exists flathub https://flathub.org/repo/flathub.flatpakrepo
-$ flatpak --user install flathub org.gnome.Platform/x86_64/3.28
-$ flatpak --user install flathub org.gnome.Sdk/x86_64/3.28
+$ flatpak --user install flathub org.freedesktop.Platform/x86_64/19.08
+$ flatpak --user install flathub org.freedesktop.Sdk/x86_64/19.08
 ```
-You should replace `x86_64` with your architecture (`i386`, `arm`, `aarch64`, `x86_64`)
-and `3.28` with the current version of the runtimes and SDK used in the [`org.mozilla.Thunderbird.json` file](https://github.com/flathub/org.mozilla.Thunderbird/blob/master/org.mozilla.Thunderbird.json#L3-L5).
 
 ## Flatpak builder
 
@@ -30,12 +28,3 @@ First thing you'll wan to do if you haven't already, is clone the repo:
 `git clone https://github.com/flathub/org.mozilla.Thunderbird.git`
 
 Then `cd org.mozilla.Thunderbird` and `make` or `make FLATPAK_BUILDER="flatpak run org.flatpak.Builder"`.
-
-### Cross compiling
-
-If you're on `x86_64` and want to
-compile for `i386`, this can be done via:
-
-`make BUILDER_OPTIONS="--arch=i386"`
-
-Keep in mind though, you'll need to install the `i386` platform and SDK.
